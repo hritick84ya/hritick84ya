@@ -18,7 +18,7 @@
 
 ## 👨‍💻 About me
 
-Nearly 4 years building enterprise Salesforce solutions across sports, financial services, field services, and media. My focus now is **agentic Salesforce**: Agentforce agents backed by solid Apex, Flow, Data Cloud and MCP foundations.
+4 years building enterprise Salesforce solutions across sports, financial services, field services, and media. My focus now is **agentic Salesforce**: Agentforce agents backed by solid Apex, Flow, Data Cloud and MCP foundations.
 
 **Certified:** Agentforce Specialist · Platform Developer I · Administrator · Service Cloud Consultant · AI Associate · AWS Cloud Practitioner
 **Trailhead:** Ranger · 182 badges · 145K+ points
