@@ -114,35 +114,18 @@ flowchart LR
 
 ---
 
-## 📊 GitHub stats
+## 🏆 Credentials
 
 <div align="center">
-
-<a href="https://github.com/hritick84ya">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=hritick84ya&show_icons=true&include_all_commits=true&border_radius=12&title_color=1B96FF&icon_color=00A1E0&text_color=E0E8F0&bg_color=0B1B2E&border_color=1B96FF">
-  <img height="170" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=hritick84ya&show_icons=true&include_all_commits=true&border_radius=12&title_color=0176D3&icon_color=00A1E0&text_color=032D60&bg_color=FFFFFF&border_color=00A1E0">
-</picture>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=hritick84ya&layout=compact&langs_count=6&border_radius=12&title_color=1B96FF&text_color=E0E8F0&bg_color=0B1B2E&border_color=1B96FF">
-  <img height="170" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hritick84ya&layout=compact&langs_count=6&border_radius=12&title_color=0176D3&text_color=032D60&bg_color=FFFFFF&border_color=00A1E0">
-</picture>
+<a href="https://www.salesforce.com/trailblazer/hritickchourasia">
+<img src="https://img.shields.io/badge/Trailhead-Ranger-032D60?style=for-the-badge&logo=salesforce&logoColor=white" />
+<img src="https://img.shields.io/badge/Badges-182-00A1E0?style=for-the-badge&logo=salesforce&logoColor=white" />
+<img src="https://img.shields.io/badge/Points-145K%2B-032D60?style=for-the-badge&logo=salesforce&logoColor=white" />
+<img src="https://img.shields.io/badge/Agentforce-Specialist-00A1E0?style=for-the-badge&logo=salesforce&logoColor=white" />
+<img src="https://img.shields.io/badge/Platform%20Developer-I-032D60?style=for-the-badge&logo=salesforce&logoColor=white" />
+<img src="https://img.shields.io/badge/Administrator-00A1E0?style=for-the-badge&logo=salesforce&logoColor=white" />
+<img src="https://img.shields.io/badge/Service%20Cloud-Consultant-032D60?style=for-the-badge&logo=salesforce&logoColor=white" />
 </a>
-
-<a href="https://github.com/hritick84ya">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=hritick84ya&border_radius=12&background=0B1B2E&border=1B96FF&ring=1B96FF&fire=00A1E0&currStreakLabel=1B96FF&currStreakNum=E0E8F0&sideNums=E0E8F0&sideLabels=8FA3B8&dates=8FA3B8">
-  <img alt="Contribution streak" src="https://streak-stats.demolab.com?user=hritick84ya&border_radius=12&background=FFFFFF&border=00A1E0&ring=0176D3&fire=00A1E0&currStreakLabel=0176D3&currStreakNum=032D60&sideNums=032D60&sideLabels=5A6B7F&dates=5A6B7F">
-</picture>
-</a>
-
-<a href="https://github.com/hritick84ya">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=hritick84ya&bg_color=0B1B2E&color=1B96FF&line=00A1E0&point=FFFFFF&area=true&area_color=00A1E0&hide_border=true">
-  <img alt="Contribution graph" src="https://github-readme-activity-graph.vercel.app/graph?username=hritick84ya&bg_color=FFFFFF&color=0176D3&line=00A1E0&point=032D60&area=true&area_color=00A1E0&hide_border=true">
-</picture>
-</a>
-
 </div>
 
 <img src="https://capsule-render.vercel.app/api?type=venom&color=0:00A1E0,100:032D60&height=100&section=footer" width="100%"/>
