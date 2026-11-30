@@ -1,13 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=200&section=header&text=Hritick%20Chourasia&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Senior%20Salesforce%20Developer&descAlignY=60&descSize=20" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00A1E0,100:032D60&height=180&section=header&text=Hritick%20Chourasia&fontSize=44&fontColor=ffffff&fontAlignY=40&desc=Senior%20Salesforce%20Developer&descAlignY=62&descSize=18" width="100%"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=00A1E0&center=true&vCenter=true&width=700&lines=Loyalty+Management+%7C+Field+Service+%7C+Apex+%26+LWC;Agentforce+%C2%B7+Data+Cloud+%C2%B7+MCP+%C2%B7+Headless;Building+reusable+open-source+Salesforce+tools;Working+towards+Salesforce+Architect" alt="Typing intro"/>
-
-![Salesforce](https://img.shields.io/badge/Salesforce-00A1E0?style=for-the-badge&logo=salesforce&logoColor=white)
-![Agentforce Specialist](https://img.shields.io/badge/Agentforce-Specialist-1798C1?style=for-the-badge)
-![Trailhead Ranger](https://img.shields.io/badge/Trailhead-Ranger-032D60?style=for-the-badge&logo=salesforce&logoColor=white)
-![Profile Views](https://komarev.com/ghpvc/?username=YOUR-USERNAME&style=for-the-badge&color=blue)
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1200&color=00A1E0&center=true&vCenter=true&width=700&lines=Loyalty+Management+%7C+Field+Service+%7C+Apex+%26+LWC;Agentforce+%C2%B7+Data+Cloud+%C2%B7+MCP;Building+reusable+open-source+Salesforce+tools" alt="Intro"/>
 
 </div>
 
@@ -16,12 +11,31 @@
 ## 👨‍💻 About me
 
 Nearly 4 years building enterprise Salesforce solutions across sports, financial services, field services, and media.
-Certified: Platform Developer I · Administrator · Service Cloud Consultant · Agentforce Specialist · AI Associate
+
+**Certified:** Platform Developer I · Administrator · Service Cloud Consultant · Agentforce Specialist · AI Associate · AWS Cloud Practitioner
+**Trailhead:** Ranger, 182 badges, 145K+ points
 
 I design scalable, maintainable Salesforce solutions and I'm building toward a **Salesforce Architect** path.
 I publish reusable open-source tools based on patterns I've used in production.
 
-📫 **Reach me:** [Email](mailto:hritick84ya@gmail.com) · [LinkedIn](your-link) · [Trailhead](your-link)
+📫 **Reach me:** [Email](mailto:hritick84ya@gmail.com) · [LinkedIn](https://www.linkedin.com/in/hritick-chourasia/) · [Trailblazer Profile](https://www.salesforce.com/trailblazer/hritickchourasia)
+
+---
+
+## ⚡ Salesforce skills
+
+<div align="center">
+<a href="https://www.linkedin.com/in/hritick-chourasia/">
+<img src="https://img.shields.io/badge/Apex-00A1E0?style=for-the-badge" />
+<img src="https://img.shields.io/badge/LWC-032D60?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Flow-00A1E0?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Loyalty%20Management-032D60?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Field%20Service-00A1E0?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Agentforce-032D60?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Data%20Cloud-00A1E0?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Git%20%26%20CI%2FCD-032D60?style=for-the-badge" />
+</a>
+</div>
 
 ---
 
@@ -51,6 +65,8 @@ I publish reusable open-source tools based on patterns I've used in production.
 - **Headless and Multi-Framework:** Headless Experience Layer, React and Angular apps, Data SDK, microfrontends, 2GP packaging
 - **AI-assisted development:** Salesforce Development plugin for Claude Code, with every change reviewed and tested by me
 
+---
+
 ## 📦 Open-source projects (in progress)
 
 | Project | What it does |
@@ -60,23 +76,15 @@ I publish reusable open-source tools based on patterns I've used in production.
 | `agentforce-starter` | Sample agent with Apex and Flow actions, plus a test approach |
 | `salesforce-mcp-template` | Starter for exposing Salesforce as MCP tools |
 
-## 🛠️ Tech stack
+<!--
+## 📊 GitHub stats (enable after you have more public commits)
 
 <div align="center">
-
-<img src="https://skillicons.dev/icons?i=js,ts,html,css,react,angular,nodejs,git,github,githubactions,vscode,aws,postman" />
-
+<a href="https://github.com/hritick84ya">
+<img height="160" src="https://github-readme-stats.vercel.app/api?username=hritick84ya&show_icons=true&hide_border=true&title_color=00A1E0&icon_color=00A1E0&text_color=6e7681&bg_color=00000000" />
+<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hritick84ya&layout=compact&hide_border=true&title_color=00A1E0&text_color=6e7681&bg_color=00000000" />
+</a>
 </div>
+-->
 
-## 📊 GitHub stats
-
-<div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=YOUR-USERNAME&show_icons=true&theme=tokyonight&hide_border=true" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR-USERNAME&layout=compact&theme=tokyonight&hide_border=true" />
-
-<img src="https://streak-stats.demolab.com?user=YOUR-USERNAME&theme=tokyonight&hide_border=true" />
-
-</div>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=100&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00A1E0,100:032D60&height=100&section=footer" width="100%"/>
