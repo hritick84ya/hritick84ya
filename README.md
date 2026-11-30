@@ -2,7 +2,7 @@
 
 **Senior Salesforce Developer | Loyalty Management · Field Service · Apex & LWC | Agentforce, MCP & Headless**
 
-Nearly 4 years building enterprise Salesforce solutions across sports, financial services, field services, and media.
+4 years building enterprise Salesforce solutions across sports, financial services, field services, and media.
 Trailhead Ranger · Platform Developer I · Administrator · Service Cloud Consultant · Agentforce Specialist · AI Associate
 
 I design scalable, maintainable Salesforce solutions and I'm building toward a **Salesforce Architect** path.
